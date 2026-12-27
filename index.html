@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sreegowri C — Computer Science student portfolio">
+  <title>Sreegowri C | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">SC<span>.</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#activities" class="nav-link">Activities</a></li>
+        <li><a href="#recognition" class="nav-link">Recognition</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> HELLO, I'M</p>
+          <h1>Sreegowri <span>C.</span></h1>
+          <h2>Computer Science Student</h2>
+          <p class="hero-description">
+            I’m a first-year B.Tech CSE student who enjoys learning how technology works
+            and turning ideas into useful projects. I’m currently exploring programming
+            and web development, one step at a time.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore my work <span>↗</span></a>
+            <a class="btn btn-outline" href="#contact">Contact me</a>
+          </div>
+          <div class="hero-note"><span class="status-dot"></span> Curious mind · Continuous learner</div>
+        </div>
+        <div class="hero-visual">
+          <div class="photo-frame">
+            <img src="images/profile.jpg" alt="Portrait of Sreegowri C" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+            <div class="photo-placeholder"><span>SC</span><small>Add your photo</small></div>
+          </div>
+          <div class="floating-card card-top"><span class="mini-icon">✦</span> Learning by building</div>
+          <div class="floating-card card-bottom"><span class="mini-icon">⌘</span> Code · Create · Grow</div>
+          <div class="circle-decoration"></div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="section section-soft" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">GET TO KNOW ME</p>
+          <h2>A little <span>about me</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-photo-container"><img src="images/profile.jpg" alt="Portrait of Sreegowri C" class="about-photo"></div>
+          <div class="about-content">
+            <p class="lead">I believe every new skill begins with curiosity and grows with practice.</p>
+            <p>
+              I’m pursuing a B.Tech in Computer Science and Engineering at KL University. Before that, I completed Intermediate in the Bi.P.C. stream with 991/1000 marks (99.1%).
+              I enjoy understanding concepts from the basics, experimenting with code,
+              and collaborating on practical ideas. At present, I’m strengthening my
+              programming fundamentals while learning front-end web development.
+            </p>
+            <div class="quick-facts">
+              <div><strong>01</strong><span>Always learning</span></div>
+              <div><strong>02</strong><span>Problem solving</span></div>
+              <div><strong>03</strong><span>Building projects</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">MY JOURNEY</p>
+          <h2>Education <span>& learning</span></h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-label">PRESENT</span>
+              <h3>Bachelor of Technology — Computer Science & Engineering</h3>
+              <p class="institution">KL University</p>
+              <p>Building a foundation in computer science, programming, mathematics and web technologies.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-label">PRE-UNIVERSITY</span>
+              <h3>Intermediate — Bi.P.C.</h3>
+              <p class="institution">Sree Chaitanya College · College Topper</p>
+              <p>991 / 1000 · 99.1% · A Grade</p>
+              <p>Recognised as a Bi.P.C. college topper in both first and second year.</p>
+              <figure class="achievement-feature">
+                <img src="images/achievements/intermediate-achievements.webp" alt="Collage showing first-year and second-year Bi.P.C. college topper recognitions and 991 marks">
+                <figcaption>Intermediate achievements · First year &amp; second year</figcaption>
+              </figure>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-label">SCHOOL</span>
+              <h3>CBSE — Class 10</h3>
+              <p class="institution">Vidyanjali High School</p>
+              <p>Completed secondary education with 89.4%, along with memorable school activities and recognitions.</p>
+              <div class="achievement-gallery">
+                <figure><img src="images/achievements/tenth-silver-jubilee.webp" alt="Silver Jubilee celebrations 2018 participant recognition"><figcaption>Silver Jubilee · 2018</figcaption></figure>
+                <figure><img src="images/achievements/tenth-sports-day.webp" alt="Sports Day certificate recognition at Vidyanjali High School in November 2022"><figcaption>Sports Day · 2022</figcaption></figure>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">WHAT I'M LEARNING</p>
+          <h2>My <span>skills</span></h2>
+          <p class="section-intro">Technologies and concepts I’m currently learning and practising.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon">〈〉</div><h3>HTML</h3><p>Structuring web pages</p></article>
+          <article class="skill-card"><div class="skill-icon">✳</div><h3>CSS</h3><p>Styling and responsive layouts</p></article>
+          <article class="skill-card"><div class="skill-icon">JS</div><h3>JavaScript</h3><p>Web page interactivity</p></article>
+          <article class="skill-card"><div class="skill-icon">☕</div><h3>Java</h3><p>Programming fundamentals</p></article>
+          <article class="skill-card"><div class="skill-icon">⌘</div><h3>DSA</h3><p>Data structures and algorithms</p></article>
+          <article class="skill-card"><div class="skill-icon">⌁</div><h3>IoT</h3><p>Exploring connected devices</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">WHAT I'VE BEEN WORKING ON</p>
+          <h2>Featured <span>projects</span></h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-art traffic-art"><span class="traffic-light"><i></i><i></i><i></i></span><span class="road-line"></span><span class="art-caption">SMART CITY / IOT</span></div>
+            <div class="project-info">
+              <span class="project-type">IOT · TEAM PROJECT</span>
+              <h3>Smart Traffic Management System</h3>
+              <p>A concept for smarter traffic flow using sensors, adaptive signals and a live dashboard, including emergency-vehicle priority.</p>
+              <div class="tag-list"><span>ESP32</span><span>Sensors</span><span>Web Dashboard</span></div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-art web-art"><div class="browser-window"><div class="browser-dots">● ● ●</div><div class="browser-content"><b>My Portfolio</b><span></span><span></span><span></span></div></div><span class="art-caption">WEB DEVELOPMENT</span></div>
+            <div class="project-info">
+              <span class="project-type">PERSONAL PROJECT</span>
+              <h3>Personal Portfolio Website</h3>
+              <p>A responsive website to introduce myself, share what I’m learning and present my projects using HTML, CSS and JavaScript.</p>
+              <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            </div>
+          </article>
+        </div>
+        <p class="project-note">More projects will be added as I continue learning and building.</p>
+      </div>
+    </section>
+
+
+    <section class="section section-soft" id="activities">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">LEARNING BEYOND THE CLASSROOM</p>
+          <h2>DTIE <span>activities &amp; expo</span></h2>
+          <p class="section-intro">Hands-on activities and collaborative project experiences from Design Thinking, Innovation &amp; Entrepreneurship.</p>
+        </div>
+        <div class="experience-grid">
+          <article class="experience-card">
+            <img src="images/dtie/newspaper-tower-challenge.webp" alt="Students collaborating to build a tall newspaper tower during a DTIE classroom activity">
+            <div class="experience-info">
+              <span class="project-type">DTIE CLASSROOM ACTIVITY</span>
+              <h3>Newspaper Tower Challenge</h3>
+              <p>A hands-on team activity focused on creative thinking, collaboration and building a tall structure using newspapers.</p>
+            </div>
+          </article>
+          <article class="experience-card">
+            <img src="images/dtie/dtie-expo.webp" alt="Student team at the DTIE project expo with laptops and faculty">
+            <div class="experience-info">
+              <span class="project-type">IDEA EXPO-2026</span>
+              <h3>DTIE Project Expo</h3>
+              <p>Participated in a project exhibition with teammates, presenting and sharing our work during the DTIE expo.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="recognition">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">CONTRIBUTION &amp; RECOGNITION</p>
+          <h2>Volunteering <span>&amp; recognition</span></h2>
+        </div>
+        <article class="certificate-card">
+          <div class="certificate-copy">
+            <span class="project-type">KL UNIVERSITY · 2026</span>
+            <h3>Certificate of Volunteering</h3>
+            <p>Recognised for valuable service and dedicated support as a volunteer for the Design Thinking, Innovation &amp; Entrepreneurship course event, IDEA EXPO-2026.</p>
+            <p class="institution">15 October 2026 · First Year Engineering Department · KL University, Hyderabad</p>
+          </div>
+          <figure class="certificate-image">
+            <img src="images/volunteering/idea-expo-volunteering-certificate.webp" alt="KL University Certificate of Volunteering for IDEA EXPO-2026">
+            <figcaption>Certificate of Volunteering · IDEA EXPO-2026</figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="interests">
+      <div class="container interests-row">
+        <div>
+          <p class="eyebrow">BEYOND THE CODE</p>
+          <h2>Things I <span>enjoy</span></h2>
+        </div>
+        <div class="interest-pills">
+          <span>Learning new things</span><span>Technology</span><span>Creative thinking</span><span>Reading</span><span>Exploring ideas</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2>Have an idea?<br><span>Let's talk.</span></h2>
+          <p class="contact-copy">I’m always open to learning, sharing ideas and connecting with fellow learners.</p>
+        </div>
+        <div class="contact-card">
+          <p class="contact-label">EMAIL</p>
+          <a href="mailto:sreegowri.c@klh.edu.in" id="email-link">sreegowri.c@klh.edu.in ↗</a>
+          <p class="contact-label">GITHUB</p>
+          <a href="https://github.com/csreeg2025-hub" target="_blank" rel="noopener noreferrer">Visit my GitHub ↗</a>
+          <p class="edit-hint">Feel free to explore my projects and coding work on GitHub.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><a class="logo" href="#home">SC<span>.</span></a><p>Designed & built by Sreegowri C.</p><a href="#home" class="back-top">Back to top ↑</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
